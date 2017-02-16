@@ -6,15 +6,15 @@ Visit [mukurtu.org](http://mukurtu.org/) for more information about what Mukurtu
 
 ## Installation
 
-To be added.
+[Quick Install Notes for Drupal Admins](https://github.com/MukurtuCMS/mukurtucms/wiki/Quick-Installation-Information-for-Experienced-Drupal-Admins)
 
 ## Information for System Administrators
 
-* [Using Features Override to Capture Local Site Customization](https://github.com/MukurtuCMS/mukurtucms/wiki/Using-Features-Override-to-Capture-Local-Site-Customization)
+[Using Features Override to Capture Local Site Customization](https://github.com/MukurtuCMS/mukurtucms/wiki/Using-Features-Override-to-Capture-Local-Site-Customization)
 
 ## Site Administration
 
-* [Changing the Front Page to Display Categories](https://github.com/MukurtuCMS/mukurtucms/wiki/Changing-the-Front-Page-to-Display-Categories)
+[Changing the Front Page to Display Categories](https://github.com/MukurtuCMS/mukurtucms/wiki/Changing-the-Front-Page-to-Display-Categories)
 
 ## Development
 
