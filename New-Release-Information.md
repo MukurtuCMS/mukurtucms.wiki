@@ -23,6 +23,12 @@ Mukurtu 2.0.7 is approaching a stable state and feedback is welcome. The current
 * Fixed bug in dictionary importer that would result in some unused fields being populated with empty values
 * Fixed bug in dictionary that would present invalid language options for new words for some users
 * Added an importer for Word Lists
+* Parts of Speech terms will now auto-create on import
+* Alternate spelling in dictionary words is now included in search
 * Updated Scald Atom importers to use semi-colon delimiters for protocol field
+* Fixed bug where some Scald atom permissions for edit and delete were not being respected
+* Fixed bug where users with no assigned communities would be incorrectly presented with the content creation buttons
+* Updated Font-Awesome in default theme
+* Security and module updates
 
 Questions or comments regarding the new release can be submitted as an [issue](https://github.com/MukurtuCMS/mukurtucms/issues/new) or by email to [support@mukurtu.org](mailto:support@mukurtu.org).
