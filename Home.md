@@ -18,6 +18,8 @@ Visit [mukurtu.org](http://mukurtu.org/) for more information about what Mukurtu
 
 [Changing the Front Page to Display Categories](https://github.com/MukurtuCMS/mukurtucms/wiki/Changing-the-Front-Page-to-Display-Categories)
 
+[Adding a Google Maps API Key](https://github.com/MukurtuCMS/mukurtucms/wiki/Adding-a-Google-Maps-API-Key)
+
 ## Development
 
 To be added.
