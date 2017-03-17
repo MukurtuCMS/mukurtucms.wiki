@@ -13,3 +13,9 @@ As a site administrator:
 * Visit the front page, you should now see "Browse by Category"
 * Optional: Edit each category taxonomy term and add a thumbnail image
 
+To enable a standalone "Browse by Category" page, after following the steps above:
+
+*Visit '/admin/structure/views/view/browse_digital_heritage_by_category/edit/'
+*Click on the "Page" display, then "enable Page"
+*Click "Save"
+*A "Browse by Category" page will be available at '/categories-browse' 
