@@ -3,7 +3,7 @@ This brief Roadmap is meant to give Mukurtu Users and potential developers an id
 
 Any feedback is welcome at support at mukurtu.org or add an issue with a label of enhancement or question. 
 
-**Short Term (next)**
+### **Short Term (next)**
 
 **Display**
 
