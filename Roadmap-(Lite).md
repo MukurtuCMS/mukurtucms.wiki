@@ -20,10 +20,12 @@ Revisit SCALD Metadata fields
 **New Content Types**
 
 People Content type  
+
   --Pulling together all the references of a person across the site to enrich the narrative about that person
 
 Place Content type
---Pulling together all the references of a specific location across the site to enrich the narrative about that place
+
+   --Pulling together all the references of a specific location across the site to enrich the narrative about that place
 
 
 **Dictionary**
