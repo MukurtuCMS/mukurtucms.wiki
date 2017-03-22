@@ -6,9 +6,11 @@ Any feedback is welcome at support at mukurtu.org or add an issue with a label o
 **Short Term (next)**
 
 **Display **
+
 Adding Content warnings on SCALD atoms and DH items
 
 **SCALD and Media** 
+
 New SCALD Providers for 3D models (Sketchfab?)
 New SCALD Provider for OHMS
 Revisit SCALD Metadata fields
@@ -16,13 +18,16 @@ Revisit SCALD Metadata fields
 **New Content Types**
 People Content type  
   --Pulling together all the references of a person across the site to enrich the narrative about that person
+
 Place Content type
 --Pulling together all the references of a specific location across the site to enrich the narrative about that place
 
 
 **Dictionary**
 Batch Export of wordlists
+
 Better browse facet for Non-ASCII characters
+
 General Layout changes based on usage feedback 
 
 **Local Customization** 
