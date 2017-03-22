@@ -75,12 +75,14 @@ Enhanced Search to better support Community Records and Multi-page Documents (re
 
 **Integrations/Code Contributions**
 
-Exposing a Mukurtu API (for lack of a better term right now) for easier contribution to Mukurtu 
+Exposing a Mukurtu API (for lack of a better term) for easier contribution to Mukurtu 
 
 
 **Visual design/customization**
 
-Front page customization, overall site design
+Enhanced Front page customization and overall site design
+
+Looking to add one or two more starter or stock base theme options
 
 **Media Enhancements**
 
