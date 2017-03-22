@@ -1,5 +1,5 @@
 
-This brief Roadmap is meant to give Mukurtu Users and potential developers an idea of the sorts of things the Mukurtu team is either currently working on, expect to work on in the future, or just possibilities.
+This brief Roadmap is meant to give Mukurtu users and potential developers an idea of the sorts of things the Mukurtu team is either currently working on, expect to work on in the future, or just possibilities.
 
 (P)  = planned
 (PS) = pretty sure we are gonna do it
