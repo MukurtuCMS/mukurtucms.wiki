@@ -39,7 +39,7 @@ General Layout changes based on usage feedback
 In 2.0.7 the feature Overrides Module was included in Mukurtu Core to enable local site customizations to be packaged up and maintained through the upgrade process. 
 
 
-**Mid to Long Term**
+### **Mid to Long Term**
 
 **Mapping**
 
