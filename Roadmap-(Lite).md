@@ -96,7 +96,7 @@ Enhanced support for transcription in general. Adding the ability to add time-co
 
 Possible OHMS Viewer Integration (PS)
 
-Possible Elan Viewer Integration (Ps/JS)
+Possible Elan Viewer Integration (PS/JS)
 
 **Exhibits**  (PS)
 
