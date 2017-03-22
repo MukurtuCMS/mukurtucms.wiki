@@ -1,5 +1,9 @@
 
-This brief Roadmap is meant to give Mukurtu Users and potential developers an idea of the sorts of things the Mukurtu team is either currently working on, expect to work on in the future, or are just ideas for where we might go...  
+This brief Roadmap is meant to give Mukurtu Users and potential developers an idea of the sorts of things the Mukurtu team is either currently working on, expect to work on in the future, or just possibilities.
+
+(P)  = planned
+(PS) = pretty sure we are gonna do it
+(JS) = just spitballin'
 
 Any feedback is welcome at support at mukurtu.org or add an issue with a label of enhancement or question. 
 
@@ -7,100 +11,100 @@ Any feedback is welcome at support at mukurtu.org or add an issue with a label o
 
 **Display**
 
-Adding Content warnings on SCALD atoms and DH items
+Adding Content warnings on SCALD atoms and DH items (P)
 
 **SCALD and Media** 
 
-New SCALD Providers for 3D models (Sketchfab?)
+New SCALD Providers for 3D models (Sketchfab?)  (PS)
 
-New SCALD Provider for OHMS
+New SCALD Provider for OHMS (PS)
 
-Revisit SCALD Metadata fields
+Revisit SCALD Metadata fields (P)
 
 **New Content Types**
 
-People Content type  
+People Content type  (P)
 
   --Pulling together all the references of a person across the site to enrich the narrative about that person
 
-Place Content type
+Place Content type   (PS)
 
    --Pulling together all the references of a specific location across the site to enrich the narrative about that place
 
 
 **Dictionary**
 
-Batch Export of wordlists
+Batch Export of wordlists (P)
 
-Better browse facet for Non-ASCII characters
+Better browse facet for Non-ASCII characters (P)
 
-General Layout changes based on usage feedback 
+General Layout changes based on usage feedback  (P)
 
 **Local Customization** 
 
-In 2.0.7 the feature Overrides Module was included in Mukurtu Core to enable local site customizations to be packaged up and maintained through the upgrade process. 
+In 2.0.7 the feature Overrides Module was included in Mukurtu Core to enable local site customizations to be packaged up and maintained through the upgrade process.  (Done - Feedback from those of you that have used this would be fantastic!)
 
 
 ### **Mid to Long Term**
 
 **Mapping**
 
-Polygon mapping
+Polygon mapping  (PS)
 
-Fuzzy mapping
+Fuzzy mapping    (PS)
 
-Point Clustering
+Point Clustering  (P)
 
 **Import/Export**
 
 Adding support Import and Export of: 
 
-Dublin Core XML
+Dublin Core XML  (PS)
 
-Mets with DC XML for item metadata
+Mets with DC XML for item metadata (PS)
 
-METS with MODS XML for item metadata
+METS with MODS XML for item metadata (PS)
 
 **Digital Preservation Micro Services**
 
 **File Fixity**
 
-Adding the ability to import an MD5 HASH and internally run MD5 and SHA hashes, internally manage and export fixity information.
+Adding the ability to import an MD5 HASH and internally run MD5 and SHA hashes, internally manage and export fixity information.  (PS)
  
 **Administrative and Reporting  Functionality**
 
-Digital Heritage Activity Reporting on added/edited/deleted Digital Heritage Items within the community.
+Digital Heritage Activity Reporting on added/edited/deleted Digital Heritage Items within the community. (PS)
 
 **Search**
 
-Enhanced Search to better support Community Records and Multi-page Documents (return page/node --- where a person is mentioned on page 70) 
+Enhanced Search to better support Community Records and Multi-page Documents (return page/node --- where a person is mentioned on page 70) (P)
 
 **Integrations/Code Contributions**
 
-Exposing a Mukurtu API (for lack of a better term) for easier contribution to Mukurtu 
+Exposing a Mukurtu API (for lack of a better term) for easier contribution to Mukurtu (P)
 
 
 **Visual design/customization**
 
-Enhanced Front page customization and overall site design
+Enhanced Front page customization and overall site design  (P)
 
-Looking to add one or two more starter or stock base theme options
+Looking to add one or two more starter or stock base theme options (P)
 
 **Media Enhancements**
 
-Enhanced support for transcription in general.
+Enhanced support for transcription in general. Adding the ability to add time-coded transcriptions and annotations directly into Mukurtu  (JS)
 
-Transcription (for audio/video), annotation, time-coded transcription
+Possible OHMS Viewer Integration (PS)
 
-Possible OHMS Viewer Integration
+Possible Elan Viewer Integration (Ps/JS)
 
-Possible Elan Viewer Integration
+**Exhibits**  (PS)
 
-**Exhibits**
+--This is more of a placeholder for a feature we would like to see in Mukurtu but we are not sure what is looks like yet.
+  
+How is it built? 
 
-What does this look like?
-
-How is it built?
+Should we build out the collections feature to be more exhibit like? 
 
 How is it accessed?
 
