@@ -100,13 +100,15 @@ Any feedback is welcome at support at mukurtu.org or add an issue with a label o
 
 **Exhibits**  (PS)
 
---This is more of a placeholder for a feature we would like to see in Mukurtu but we are not sure what is looks like yet.
+--This is a feature Mukurtu users have expressed interest in, however, we need more clear direction fro functionality. 
   
-* How is it built? 
+* Ability to create visually appealing exhibits for a small portion of DH content.
+
+* Should allow admins to define look and feel and condensed summaries/exhibit text.
 
 * Should we build out the collections feature to be more exhibit like? 
 
 * How is it accessed?
 
-* Does it have a different theme?
+
 
