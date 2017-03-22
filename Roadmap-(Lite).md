@@ -11,102 +11,102 @@ Any feedback is welcome at support at mukurtu.org or add an issue with a label o
 
 **Display**
 
-Adding Content warnings on SCALD atoms and DH items (P)
+* Adding Content warnings on SCALD atoms and DH items (P)
 
 **SCALD and Media** 
 
-New SCALD Providers for 3D models (Sketchfab?)  (PS)
+* New SCALD Providers for 3D models (Sketchfab?)  (PS)
 
-New SCALD Provider for OHMS (PS)
+* New SCALD Provider for OHMS (PS)
 
-Revisit SCALD Metadata fields (P)
+* Revisit SCALD Metadata fields (P)
 
 **New Content Types**
 
-People Content type  (P)
+* People Content type  (P)
 
   --Pulling together all the references of a person across the site to enrich the narrative about that person
 
-Place Content type   (PS)
+* Place Content type   (PS)
 
    --Pulling together all the references of a specific location across the site to enrich the narrative about that place
 
 
 **Dictionary**
 
-Batch Export of wordlists (P)
+* Batch Export of wordlists (P)
 
-Better browse facet for Non-ASCII characters (P)
+* Better browse facet for Non-ASCII characters (P)
 
-General Layout changes based on usage feedback  (P)
+* General Layout changes based on usage feedback  (P)
 
 **Local Customization** 
 
-In 2.0.7 the feature Overrides Module was included in Mukurtu Core to enable local site customizations to be packaged up and maintained through the upgrade process.  (Done - Feedback from those of you that have used this would be fantastic!)
+* In 2.0.7 the feature Overrides Module was included in Mukurtu Core to enable local site customizations to be packaged up and maintained through the upgrade process.  (Done - Feedback from those of you that have used this would be fantastic!)
 
 
 ### **Mid to Long Term**
 
 **Mapping**
 
-Polygon mapping  (PS)
+* Polygon mapping  (PS)
 
-Fuzzy mapping    (PS)
+* Fuzzy mapping    (PS)
 
-Point Clustering  (P)
+* Point Clustering  (P)
 
 **Import/Export**
 
-Adding support Import and Export of: 
+* Adding support Import and Export of: 
 
-Dublin Core XML  (PS)
+* Dublin Core XML  (PS)
 
-Mets with DC XML for item metadata (PS)
+* Mets with DC XML for item metadata (PS)
 
-METS with MODS XML for item metadata (PS)
+* METS with MODS XML for item metadata (PS)
 
 **Digital Preservation Micro Services**
 
 **File Fixity**
 
-Adding the ability to import an MD5 HASH and internally run MD5 and SHA hashes, internally manage and export fixity information.  (PS)
+* Adding the ability to import an MD5 HASH and internally run MD5 and SHA hashes, internally manage and export fixity information.  (PS)
  
 **Administrative and Reporting  Functionality**
 
-Digital Heritage Activity Reporting on added/edited/deleted Digital Heritage Items within the community. (PS)
+* Digital Heritage Activity Reporting on added/edited/deleted Digital Heritage Items within the community. (PS)
 
 **Search**
 
-Enhanced Search to better support Community Records and Multi-page Documents (return page/node --- where a person is mentioned on page 70) (P)
+* Enhanced Search to better support Community Records and Multi-page Documents (return page/node --- where a person is mentioned on page 70) (P)
 
 **Integrations/Code Contributions**
 
-Exposing a Mukurtu API (for lack of a better term) for easier contribution to Mukurtu (P)
+* Exposing a Mukurtu API (for lack of a better term) for easier contribution to Mukurtu (P)
 
 
 **Visual design/customization**
 
-Enhanced Front page customization and overall site design  (P)
+* Enhanced Front page customization and overall site design  (P)
 
-Looking to add one or two more starter or stock base theme options (P)
+* Looking to add one or two more starter or stock base theme options (P)
 
 **Media Enhancements**
 
-Enhanced support for transcription in general. Adding the ability to add time-coded transcriptions and annotations directly into Mukurtu  (JS)
+* Enhanced support for transcription in general. Adding the ability to add time-coded transcriptions and annotations directly into Mukurtu  (JS)
 
-Possible OHMS Viewer Integration (PS)
+* Possible OHMS Viewer Integration (PS)
 
-Possible Elan Viewer Integration (PS/JS)
+* Possible Elan Viewer Integration (PS/JS)
 
 **Exhibits**  (PS)
 
 --This is more of a placeholder for a feature we would like to see in Mukurtu but we are not sure what is looks like yet.
   
-How is it built? 
+* How is it built? 
 
-Should we build out the collections feature to be more exhibit like? 
+* Should we build out the collections feature to be more exhibit like? 
 
-How is it accessed?
+* How is it accessed?
 
-Does it have a different theme?
+* Does it have a different theme?
 
