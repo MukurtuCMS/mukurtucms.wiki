@@ -100,7 +100,7 @@ Any feedback is welcome at support at mukurtu.org or add an issue with a label o
 
 **Exhibits**  (PS)
 
---This is a feature Mukurtu users have expressed interest in, however, we need more clear direction fro functionality. 
+--This is a feature Mukurtu users have expressed interest in, however, we need more clear direction for exact functionality. 
   
 * Ability to create visually appealing exhibits for a small portion of DH content.
 
