@@ -42,7 +42,7 @@ Any feedback is welcome at support at mukurtu.org or add an issue with a label o
 
 **Local Customization** 
 
-* In 2.0.7 the feature Overrides Module was included in Mukurtu Core to enable local site customizations to be packaged up and maintained through the upgrade process.  (Done - Feedback from those of you that have used this would be fantastic!)
+* In 2.0.7 the Feature Overrides Module [(documentation here)](https://github.com/MukurtuCMS/mukurtucms/wiki/Using-Features-Override-to-Capture-Local-Site-Customization)was included in Mukurtu Core to enable local site customizations to be packaged up and maintained through the upgrade process.  (Done - Feedback from those of you that have used this would be fantastic!)
 
 
 ### **Mid to Long Term**
