@@ -1,11 +1,11 @@
 
-This brief Roadmap is meant to give Mukurtu users and potential developers an idea of the sorts of things the Mukurtu team is either currently working on, expect to work on in the future, or just possibilities.
+This brief Roadmap is meant to give Mukurtu users and potential developers an idea of the sorts of things the Mukurtu team is either currently working on, expect to work on in the future, or just looking at possibilities.
 
 (P)  = planned
 (PS) = pretty sure we are gonna do it
 (JS) = just spitballin'
 
-Any feedback is welcome at support at mukurtu.org or add an issue with a label of enhancement or question. 
+Any feedback is welcome at support at mukurtu.org or add an issue with a label of enhancement or question in this repository. 
 
 ### **Short Term (next)**
 
