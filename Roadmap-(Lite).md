@@ -55,7 +55,7 @@ Any feedback is welcome at support at mukurtu.org or add an issue with a label o
 
 * Point Clustering  (P)
 
-**Import/Export**
+**Import/Export** \*
 
 * Adding support Import and Export of: 
 
@@ -65,13 +65,13 @@ Any feedback is welcome at support at mukurtu.org or add an issue with a label o
 
 * METS with MODS XML for item metadata (PS)
 
-**Digital Preservation Micro Services**
+**Digital Preservation Micro Services** \*
 
 **File Fixity**
 
 * Adding the ability to import an MD5 HASH and internally run MD5 and SHA hashes, internally manage and export fixity information.  (PS)
  
-**Administrative and Reporting  Functionality**
+**Administrative and Reporting  Functionality** \*
 
 * Digital Heritage Activity Reporting on added/edited/deleted Digital Heritage Items within the community. (PS)
 
@@ -110,5 +110,5 @@ Any feedback is welcome at support at mukurtu.org or add an issue with a label o
 
 * How is it accessed?
 
-
+\*These features were explored in depth from a planning grant funded by the Carnegie Mellon Foundation.  For a detailed scope of work on these features please see this [document](https://libraries.wsu.edu/mukurtu-shared-dev). 
 
