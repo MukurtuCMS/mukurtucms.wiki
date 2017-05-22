@@ -1,6 +1,6 @@
 This page collects known issues and bugs, updates on those issues, and workarounds where possible.
 
-# 2.0.7
+# 2.0.7(.1)
 * Collections: When viewing a digital heritage collection page, no digital heritage items are displayed. 
     * This bug was introduced in 2.0.7, and will be patched in 2.0.8 (May/June 2017 release).
     * Digital heritage items can still be viewed grouped in their collections by filtering by collection on the digital heritage browse page.
