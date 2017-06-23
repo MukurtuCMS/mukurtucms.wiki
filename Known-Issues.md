@@ -9,3 +9,5 @@ This page collects known issues and bugs, updates on those issues, and workaroun
     * A book page can be created with one media asset (or none), and once created can be edited and multiple media assets can be added.
 * Dewplayer media player: in some locations (eg: dictionary entries), the previous media player (dewplayer) is still showing instead of the newer HTML5 player.
     * This bug is present in 2.0.7, and will be patches in 2.0.8 (May/June 2017 release).
+* Roundtrip/Batch Import: The "Import Images/Audio/Video/Files" tools on the dashboard are not intended to be used for updating media metadata. The best way to edit media metadata is through the web interface, or by exporting content, then importing an updated spreadsheet.
+    * This is present in 2.0.7 and below. These links will likely be removed in a future release.
