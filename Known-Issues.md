@@ -1,6 +1,6 @@
 This page collects known issues and bugs, updates on those issues, and workarounds where possible.
 
-# 2.0.7(.1)
+# 2.0.8 (released 2017-08-31)
 
 # 2.0.7(.1)
 * Collections: When viewing a digital heritage collection page, no digital heritage items are displayed. 
