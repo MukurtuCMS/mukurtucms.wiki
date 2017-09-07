@@ -11,7 +11,7 @@ Any feedback is welcome at support at mukurtu.org or add an issue with a label o
 
 **Display**
 
-* Adding Content warnings on SCALD atoms and DH items (P)
+* Adding Content warnings on SCALD atoms and DH items (first iteration released in [2.0.8](https://github.com/MukurtuCMS/mukurtucms/blob/master/VERSION.md))
 
 **SCALD and Media** 
 
@@ -19,11 +19,11 @@ Any feedback is welcome at support at mukurtu.org or add an issue with a label o
 
 * New SCALD Provider for OHMS (PS)
 
-* Revisit SCALD Metadata fields (P)
+* Revisit SCALD Metadata fields (in [2.0.8](https://github.com/MukurtuCMS/mukurtucms/blob/master/VERSION.md)the display of SCALD atom metadata was consolidated to expedite atom creation)
 
 **New Content Types**
 
-* People Content type  (P)
+* People Content type  (first iteration released in [2.0.8](https://github.com/MukurtuCMS/mukurtucms/blob/master/VERSION.md))
 
   --Pulling together all the references of a person across the site to enrich the narrative about that person
 
@@ -36,7 +36,7 @@ Any feedback is welcome at support at mukurtu.org or add an issue with a label o
 
 * Batch Export of wordlists (P)
 
-* Better browse facet for Non-ASCII characters (P)
+* Better browse facet for Non-ASCII characters (currently working on this for 2.0.9)
 
 * General Layout changes based on usage feedback  (P)
 
