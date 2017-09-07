@@ -19,7 +19,7 @@ Any feedback is welcome at support at mukurtu.org or add an issue with a label o
 
 * New SCALD Provider for OHMS (PS)
 
-* Revisit SCALD Metadata fields (in [2.0.8](https://github.com/MukurtuCMS/mukurtucms/blob/master/VERSION.md)the display of SCALD atom metadata was consolidated to expedite atom creation)
+* Revisit SCALD Metadata fields (in [2.0.8](https://github.com/MukurtuCMS/mukurtucms/blob/master/VERSION.md) the display of SCALD atom metadata was consolidated to expedite atom creation)
 
 **New Content Types**
 
