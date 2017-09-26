@@ -1,6 +1,6 @@
 Visit [mukurtu.org](http://mukurtu.org/) for more information about what Mukurtu does.
 
-**Current Version: [2.0.8](https://github.com/MukurtuCMS/mukurtucms/wiki/New-Release-Information)**
+**Current Version: [2.0.8](https://github.com/MukurtuCMS/mukurtucms/releases/tag/2.0.8)**
 
 **Upcoming Release: 2.0.9**
 
