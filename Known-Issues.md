@@ -1,6 +1,10 @@
 This page collects known issues and bugs, updates on those issues, and workarounds where possible.
 
 # 2.0.8 (released 2017-08-31)
+* Uploading Media Assets: When clicking the media asset icons on the SCALD library sidebar, nothing happens and media assets cannot be imported. This issue only affects certain Chrome browser configurations, and appears to occur inconsistently.
+    * This bug was introduced in 2.0.8 and will be patched in 2.0.9.
+    * Media assets can still be imported through the "Add Media" link on the dashboard.
+    * This bug does not affect browsers other than Chrome.
 * Roundtrip/Batch Import: The "Import Images/Audio/Video/Files" tools on the dashboard are not intended to be used for updating media metadata. The best way to edit media metadata is through the web interface, or by exporting content, then importing an updated spreadsheet.
     * This is present in 2.0.8 and below. These links may be removed or modified in a future release.
 
