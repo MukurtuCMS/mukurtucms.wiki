@@ -61,19 +61,23 @@ Any feedback is welcome at support at mukurtu.org or add an issue with a label o
 
 * Dublin Core XML  (PS)
 
-* Mets with DC XML for item metadata (PS)
+* METS with DC XML for item metadata (PS)
 
 * METS with MODS XML for item metadata (PS)
+
+--Support of XML import/export as described above is currently scheduled to be completed by the end of 2018.
 
 **Digital Preservation Micro Services** \*
 
 **File Fixity**
 
-* Adding the ability to import an MD5 HASH and internally run MD5 and SHA hashes, internally manage and export fixity information.  (PS)
+* Adding the ability to import an MD5 HASH and internally run MD5 and SHA hashes, internally manage and export fixity information.  (PS)   (Work on this is in progress on this [branch](https://github.com/MukurtuCMS/mukurtucms/tree/tw16035302-fixity) 
  
 **Administrative and Reporting  Functionality** \*
 
 * Digital Heritage Activity Reporting on added/edited/deleted Digital Heritage Items within the community. (PS)
+
+--Increased reporting of Digital  Heritage reporting is currently scheduled to be completed by the end of 2018.
 
 **Search**
 
