@@ -71,7 +71,7 @@ Any feedback is welcome at support at mukurtu.org or add an issue with a label o
 
 **File Fixity**
 
-* Adding the ability to import an MD5 HASH and internally run MD5 and SHA hashes, internally manage and export fixity information.  (PS)   (Work on File Fixity is in progress on this [branch](https://github.com/MukurtuCMS/mukurtucms/tree/tw16035302-fixity) )
+* Adding the ability to import an MD5 HASH and internally run MD5 and SHA hashes, internally manage and export fixity information.  (PS)   (Work on File Fixity is in progress on this [branch](https://github.com/MukurtuCMS/mukurtucms/tree/tw16035302-fixity) and is estimated to be complete by the end of 2018)
  
 **Administrative and Reporting  Functionality** \*
 
