@@ -1,8 +1,8 @@
 Visit [mukurtu.org](http://mukurtu.org/) for more information about what Mukurtu does.
 
-**Current Version: [2.0.8](https://github.com/MukurtuCMS/mukurtucms/releases/tag/2.0.8)**
+**Current Version: [2.0.12](https://github.com/MukurtuCMS/mukurtucms/releases/tag/2.0.12)**
 
-**Upcoming Release: 2.0.9**
+**Upcoming Release: 2.1**
 
 ## Installation
 
