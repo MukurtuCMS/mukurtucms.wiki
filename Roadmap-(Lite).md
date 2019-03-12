@@ -114,5 +114,6 @@ Any feedback is welcome at support at mukurtu.org or add an issue with a label o
 
 * How is it accessed?
 
-\*These features were explored in depth from a planning grant funded by the Andrew W. Mellon [Foundation](https://mellon.org).  For a detailed scope of work on these features please see this [document](https://libraries.wsu.edu/mukurtu-shared-dev). 
+**Move to Drupal 8**
 
+\*These features were explored in depth from a planning grant funded by the Andrew W. Mellon [Foundation](https://mellon.org).  For a detailed scope of work on these features please see this [document](https://libraries.wsu.edu/mukurtu-shared-dev). 
