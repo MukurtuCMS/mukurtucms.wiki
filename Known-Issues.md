@@ -1,5 +1,30 @@
 This page collects known issues and bugs, updates on those issues, and workarounds where possible.
 
+# 2.1.0 (released 2019-02-13) All are expected to be patched in 2.1.1
+* Some batch import/export tools are only being exposed to drupal admins, not Mukurtu Administrators.
+    * Exports should only be run by drupal admins.
+* No footer box.
+    * If needed, a new block can be added.
+* Original Date field in digital heritage importer erroneously populating current date if field is present but empty.
+    * If field is not being used, do not include at all in the import sheets.
+    * Recommend including a documented false/flag date so items can be corrected post-update.
+* Original Date field (mm-dd) cannot be de-selected once values are entered.
+    * No current workaround.
+* mp4 files not rendering properly in Safari.
+    * No current workaround
+* Occasional issues with search index after upgrade.
+    * See here to resolve: https://github.com/MukurtuCMS/mukurtucms/wiki/Recreate-a-search-index-table
+* Some theme settings links from Dashboard not auto-directing to current theme.
+    * Manually check selected theme at top of pages before making changes.
+* Language Steward cannot edit existing dictionary words.
+    * No current workaround without granting drupal admin role.
+* GUID/NID fields not handling leading whitespaces in importers.
+    * Avoid leading whitespaces.
+* Some native OG fields showing in community/protocol forms.
+    * No current workaround.
+* Demo.zip file has incorrect path separators.
+    * Ensure that correct '/' separator is used in filepaths.
+
 # 2.0.8 (released 2017-08-31)
 * Uploading Media Assets: When clicking the media asset icons on the SCALD library sidebar, nothing happens and media assets cannot be imported. This issue only affects certain Chrome browser configurations on PC.
     * This bug was introduced in 2.0.8 and will be patched in 2.0.9.
