@@ -24,6 +24,8 @@ This page collects known issues and bugs, updates on those issues, and workaroun
     * No current workaround.
 * Demo.zip file has incorrect path separators.
     * Ensure that correct '/' separator is used in filepaths.
+* Erroneous AJAX errors occurring.
+    * If the updates/imports/changes are successful, these can be safely ignored.
 
 # 2.0.8 (released 2017-08-31)
 * Uploading Media Assets: When clicking the media asset icons on the SCALD library sidebar, nothing happens and media assets cannot be imported. This issue only affects certain Chrome browser configurations on PC.
