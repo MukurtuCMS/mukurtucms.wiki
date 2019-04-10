@@ -1,6 +1,6 @@
 This page collects known issues and bugs, updates on those issues, and workarounds where possible.
 
-# 2.1.0 (released 2019-02-13) All are expected to be patched in 2.1.1
+# 2.1.0 (released 2019-02-13) When patched, version information will be updated.
 * Some batch import/export tools are only being exposed to drupal admins, not Mukurtu Administrators.
     * Exports should only be run by drupal admins.
 * No footer box.
