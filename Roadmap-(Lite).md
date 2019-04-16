@@ -57,13 +57,13 @@ Any feedback is welcome at support at mukurtu.org or add an issue with a label o
 **Move off Drupal 7 (P)**
 * Migrate to Drupal 8/9
  
-**Import/Export ***
+**Import/Export**
 * Adding support Import and Export of:
 * Dublin Core XML (PS)
 * METS with DC XML for item metadata (PS)
 * METS with MODS XML for item metadata (PS)
  
-**Administrative and Reporting Functionality ***
+**Administrative and Reporting Functionality**
 * Digital Heritage Activity Reporting on added/edited/deleted Digital Heritage Items within the community. (PS)
  
 **Integrations/Code Contributions**
