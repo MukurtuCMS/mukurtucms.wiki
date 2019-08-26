@@ -4,6 +4,6 @@ As of June 22, 2016 Google requires an API key for use of Google Maps for new si
 
 * Register for an API key here: https://developers.google.com/maps/documentation/javascript/get-api-key
 * On your Mukurtu site, copy your new API key to these two fields:
- * /admin/config/content/geofield_gmap
- * /admin/config/content/geofield_map
+   * /admin/config/content/geofield_gmap
+   * /admin/config/content/geofield_map
 * You may need to clear the Drupal cache before maps will work
