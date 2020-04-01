@@ -1,6 +1,7 @@
 Visit [mukurtu.org](http://mukurtu.org/) for more information about what Mukurtu does.
 
 **Current Version: [2.1.3](https://github.com/MukurtuCMS/mukurtucms/releases/tag/2.1.3)**
+
 **[Post-Drupal7 development announcement and timeline](https://us12.campaign-archive.com/?u=0b0b343dc81346ec97cfc51d9&id=7f707a5a0e)**
 
 ## Installation
