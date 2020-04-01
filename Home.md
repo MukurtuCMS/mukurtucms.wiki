@@ -20,4 +20,4 @@ Visit [mukurtu.org](http://mukurtu.org/) for more information about what Mukurtu
 
 ## Development
 
-To be added.
+[Roadmap (Lite)](https://github.com/MukurtuCMS/mukurtucms/wiki/Roadmap-(Lite))
