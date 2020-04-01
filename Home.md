@@ -1,6 +1,6 @@
 Visit [mukurtu.org](http://mukurtu.org/) for more information about what Mukurtu does.
 
-**Current Version: [2.1.2](https://github.com/MukurtuCMS/mukurtucms/releases/tag/2.1.2)**
+**Current Version: [2.1.3](https://github.com/MukurtuCMS/mukurtucms/releases/tag/2.1.3)**
 
 ## Installation
 
@@ -13,8 +13,6 @@ Visit [mukurtu.org](http://mukurtu.org/) for more information about what Mukurtu
 [Using Features Override to Capture Local Site Customization](https://github.com/MukurtuCMS/mukurtucms/wiki/Using-Features-Override-to-Capture-Local-Site-Customization)
 
 ## Site Administration
-
-[Changing the Front Page to Display Categories](https://github.com/MukurtuCMS/mukurtucms/wiki/Changing-the-Front-Page-to-Display-Categories)
 
 [Adding a Google Maps API Key](https://github.com/MukurtuCMS/mukurtucms/wiki/Adding-a-Google-Maps-API-Key)
 
