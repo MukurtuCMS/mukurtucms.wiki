@@ -1,7 +1,7 @@
 # Quick Install Details for Experienced Drupal Admins
 
 * Mukurtu installs exactly like Drupal but uses a custom install profile
-* Mukurtu does not currently support PHP 7.3. PHP 7.2 is the current recommended version.
+* Mukurtu is confirmed to run on PHP 7.2,7.3 and is reported to run fine on 7.4.  PHP 8 is not supported
 * Fill out your database details in `sites/default/settings.php` file before installation for best results
 
 ###  PHP settings
