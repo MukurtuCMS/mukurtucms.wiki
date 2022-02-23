@@ -1,5 +1,9 @@
 # CONTENTS
 
+Mukurtu in a Windows environment is not currently recommended. The application requirements for Drupal 7 allow for installation and use in a Windows based envrionment. The Mukurtu CMS team only performs unit, regression, and functional tests on Linux/Unix-based systems.
+
+
+
 
  * Requirements and notes
  * Installation
