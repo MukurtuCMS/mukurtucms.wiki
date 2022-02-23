@@ -8,7 +8,7 @@ Visit [mukurtu.org](http://mukurtu.org/) for more information about what Mukurtu
 
 [Quick Install Notes for Drupal Admins](https://github.com/MukurtuCMS/mukurtucms/wiki/Quick-Installation-Information-for-Experienced-Drupal-Admins)
 
-[Installing Mukurtu on Windows:  informational useonly -- deprecated](https://github.com/MukurtuCMS/mukurtucms/wiki/Installing-Mukurtu-on-Windows)
+[Installing Mukurtu on Windows:  informational use only -- deprecated](https://github.com/MukurtuCMS/mukurtucms/wiki/Installing-Mukurtu-on-Windows)
 
 ## Information for System Administrators
 
